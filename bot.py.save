@@ -1,0 +1,44 @@
+from telegram.ext import ApplicationBuilder, CommandHandler
+
+TOKEN = "YOUR_BOT_TOKEN_HERE"
+
+async def start(update, context):
+    await update.message.reply_text(
+        "👋 Hello Ojas!\n"
+        "🤖 Your Telegram bot is working successfully!"
+    )
+
+app = ApplicationBuilder().token(TOKEN).build()
+app.add_handler(CommandHandler("start", start))
+
+print("Bot is running...")
+app.run_polling()
+
+
+from telegram.ext import ApplicationBuilder, CommandHandler
+
+TOKEN = "YOUR_BOT_TOKEN_HERE"
+
+async def start(update, context):
+    await update.message.reply_text(
+        "👋 Hello Ojas!\n"
+        "🤖 Your Telegram bot is working successfully!"
+    )
+
+app = ApplicationBuilder().token(TOKEN).build()
+app.add_handler(CommandHandler("start", start))
+
+print("Bot is running...")
+app.run_polling()TOKEN = "YOUR_BOT_TOKEN_HERE"
+
+async def start(update, context):
+    await update.message.reply_text(
+        "👋 Hello Ojas!\n"
+        "🤖 Your Telegram bot is working successfully!"
+    )
+
+app = ApplicationBuilder().token(TOKEN).build()
+app.add_handler(CommandHandler("start", start))
+
+print("Bot is running...")
+app.run_polling()8267438426:AAH_gSc_sWhi1YuBrux7apuG15LnxJKwDFc
